@@ -1,0 +1,3 @@
+Research and development notes on the new AI prototype.
+This is document version 8.0.0
+Created at: 1770721015.4249187

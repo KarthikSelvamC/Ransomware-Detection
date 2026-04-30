@@ -1,0 +1,10 @@
+pandas
+streamlit
+matplotlib
+psutil
+watchdog
+flask
+flask-cors
+numpy
+pillow
+requests

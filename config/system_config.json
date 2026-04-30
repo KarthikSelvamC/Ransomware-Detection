@@ -1,0 +1,8 @@
+{
+  "entropy_threshold": 7.35,
+  "auto_response": true,
+  "scan_interval_ms": 1000,
+  "burst_threshold": 8,
+  "backup_interval_minutes": 1,
+  "protection_mode": "ACTIVE-KILL"
+}
