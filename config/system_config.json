@@ -1,5 +1,5 @@
 {
-  "entropy_threshold": 7.35,
+  "entropy_threshold": 6.67,
   "auto_response": true,
   "scan_interval_ms": 1000,
   "burst_threshold": 8,

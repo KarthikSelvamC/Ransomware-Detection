@@ -1,197 +1,499 @@
 timestamp,event_type,src_path
-2026-04-30 13:01:21,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:21,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:21,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:21,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
-2026-04-30 13:01:22,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:01:22,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:01:22,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:01:22,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:22,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
-2026-04-30 13:01:23,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:01:23,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:01:23,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:01:23,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:23,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
-2026-04-30 13:01:24,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:01:24,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:01:24,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:01:24,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:07:26,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
-2026-04-30 13:07:26,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
-2026-04-30 13:07:26,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
-2026-04-30 13:07:26,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
-2026-04-30 13:07:35,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
-2026-04-30 13:07:44,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
-2026-04-30 13:07:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
-2026-04-30 13:07:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
-2026-04-30 13:07:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
-2026-04-30 13:07:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
-2026-04-30 13:08:19,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
-2026-04-30 13:08:19,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
-2026-04-30 13:08:19,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
-2026-04-30 13:08:19,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
-2026-04-30 13:08:27,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
-2026-04-30 13:08:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
-2026-04-30 13:08:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
-2026-04-30 13:08:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
-2026-04-30 13:08:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
-2026-04-30 13:09:13,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
-2026-04-30 13:09:13,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
-2026-04-30 13:09:13,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
-2026-04-30 13:09:13,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:09:24,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
-2026-04-30 13:09:36,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:36,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:36,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:36,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:39,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:39,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:39,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:39,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:40,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:40,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:40,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:40,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:41,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:41,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:41,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:41,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:42,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:43,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:44,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:44,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:44,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:44,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:46,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9 2.txt
-2026-04-30 13:09:46,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12 2.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:29,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:33,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:33,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:33,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:33,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:36,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:53,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:58,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:58,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:58,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:21:58,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:39,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:39,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:39,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:39,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:22:40,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:22:40,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:22:40,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:22:40,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:40,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:22:41,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:22:41,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:22:41,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:22:41,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:41,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:22:42,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:22:42,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:22:42,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:22:42,RENAMED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:22:42,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt.locked
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:32,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,CREATED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_1.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_2.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_3.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_4.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_5.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_6.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_7.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_8.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_9.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_10.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_11.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_12.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_13.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_14.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
+2026-04-30 13:32:38,MODIFIED,/Users/karthikselvam/Documents/bruhhhh/ransomware_test/document_15.txt
