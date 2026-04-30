@@ -1,7 +1,7 @@
 import os
 import shutil
 
-TARGET_DIR = "/Users/karthikselvam/Documents/bruhhhh/ransomware_test"
+TARGET_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ransomware_test")
 
 def reset_files():
     print(f"🔄 Resetting ransomware test environment in {TARGET_DIR}...")

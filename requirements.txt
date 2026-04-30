@@ -1,10 +1,25 @@
-pandas
-streamlit
-matplotlib
-psutil
-watchdog
-flask
-flask-cors
-numpy
-pillow
-requests
+# ==============================
+# REWS — Ransomware Early Warning System
+# Python 3.9+ required
+# Install: pip install -r requirements.txt
+# ==============================
+
+# Core data & display
+pandas==2.3.3
+numpy==2.0.2
+matplotlib==3.9.4
+
+# Dashboard
+streamlit==1.50.0
+
+# System monitoring
+psutil==7.2.2
+watchdog==6.0.0
+
+# Web backend
+flask==3.1.3
+flask-cors==6.0.2
+
+# Networking & utilities
+requests==2.32.5
+pillow==11.3.0

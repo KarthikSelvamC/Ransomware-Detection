@@ -1,0 +1,68 @@
+# ==============================
+# REWS — Ransomware Early Warning System
+# .gitignore
+# ==============================
+
+# --- Python virtual environments ---
+.venv/
+venv/
+Venv/
+env/
+ENV/
+
+# --- Python bytecode & caches ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# --- Distribution / packaging ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# --- Pip / package management ---
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Runtime logs (auto-generated, not source) ---
+logs/*.csv
+logs/*.log
+
+# --- macOS system files ---
+.DS_Store
+DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Backup snapshots (large, auto-generated) ---
+backups/
+
+# --- Ransomware test sandbox (volatile runtime state) ---
+ransomware_test/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Environment variables ---
+.env
+.env.*
+
+# --- Test / coverage ---
+.coverage
+.pytest_cache/
+htmlcov/

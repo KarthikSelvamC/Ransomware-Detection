@@ -7,7 +7,7 @@ from datetime import datetime
 # AEGIS RECOVERY ENGINE
 # ==============================
 
-BASE_DIR = "/Users/karthikselvam/Documents/bruhhhh"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SANDBOX_DIR = os.path.join(BASE_DIR, "ransomware_test")
 BACKUP_1 = os.path.join(BASE_DIR, "backups/backup1")
 BACKUP_2 = os.path.join(BASE_DIR, "backups/backup2")

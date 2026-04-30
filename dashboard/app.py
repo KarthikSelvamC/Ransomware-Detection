@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 # ==============================
 # PATHS
 # ==============================
-BASE_DIR = "/Users/karthikselvam/Documents/bruhhhh"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_FILE = os.path.join(BASE_DIR, "config/system_config.json")
 LOG_DIR = os.path.join(BASE_DIR, "logs")
 BACKUP_DIR = os.path.join(BASE_DIR, "backups")

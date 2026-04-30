@@ -4,7 +4,7 @@ import random
 import string
 
 # CONFIG
-TARGET_DIR = "/Users/karthikselvam/Documents/bruhhhh/ransomware_test"
+TARGET_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ransomware_test")
 
 def simulate_ransomware():
     print("🔥 [ATTACKER] Starting malicious encryption process...")

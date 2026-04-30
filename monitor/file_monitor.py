@@ -15,7 +15,7 @@ from collections import deque
 # ==============================
 # PATH DEFINITIONS
 # ==============================
-BASE_DIR = "/Users/karthikselvam/Documents/bruhhhh"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MONITORED_DIR = os.path.join(BASE_DIR, "ransomware_test")
 CONFIG_FILE = os.path.join(BASE_DIR, "config/system_config.json")
 LOG_DIR = os.path.join(BASE_DIR, "logs")
